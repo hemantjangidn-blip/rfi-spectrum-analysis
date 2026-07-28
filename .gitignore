@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+outputs/
+
+.idea/
+.vscode/
+
+.DS_Store
+
+sample_data/

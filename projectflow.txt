@@ -1,0 +1,62 @@
+RFI Spectrum Analysis Toolkit
+│
+├── Input
+│   └── sample_data/data.csv
+│
+├── main.py
+│   │
+│   ├── Parse command-line arguments
+│   ├── Validate input file
+│   └── Execute analysis pipeline
+│
+├── src/
+│   │
+│   ├── data_loader.py
+│   │      └── Read CSV dataset
+│   │
+│   ├── preprocessing.py
+│   │      ├── Remove timestamp column
+│   │      ├── Convert to NumPy array
+│   │      ├── Generate frequency axis
+│   │      ├── Compute mean spectrum
+│   │      ├── Compute max-hold spectrum
+│   │      ├── Estimate noise floor
+│   │      └── Generate band masks
+│   │
+│   ├── peak_detection.py
+│   │      ├── Compute detection threshold
+│   │      ├── Detect RFI peaks
+│   │      ├── Compute prominence
+│   │      ├── Classify in-band/out-of-band
+│   │      └── Estimate interference source
+│   │
+│   ├── statistics.py
+│   │      ├── Mean power
+│   │      ├── Median power
+│   │      ├── Standard deviation
+│   │      ├── Dynamic range
+│   │      ├── Peak density
+│   │      └── Peak statistics
+│   │
+│   ├── visualization.py
+│   │      ├── Full spectrum plot
+│   │      ├── Band comparison plot
+│   │      ├── Dynamic spectrum heatmap
+│   │      ├── Power histogram
+│   │      └── Top peaks visualization
+│   │
+│   └── reporting.py
+│          ├── Generate analysis report
+│          ├── Summarize statistics
+│          ├── Summarize detected peaks
+│          └── Save report
+│
+├── outputs/
+│   ├── full_spectrum.png
+│   ├── band_comparison.png
+│   ├── dynamic_spectrum.png
+│   ├── power_histogram.png
+│   ├── top_peaks.png
+│   └── rfi_report.txt
+│
+└── End
